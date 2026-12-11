@@ -56,8 +56,6 @@ jobs:
           persist-credentials: false
       - run: npm test
         env:
-          WORKSPACE_APP: .core/core/workspace-app
-        env:
           WORKSPACE_APP: ${{ github.workspace }}/.dashboard/core/workspace-app
       - name: every shell script parses
         run: |
