@@ -1,5 +1,9 @@
 # @webship.co/workspace-google-drive
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-google-drive) · [GitHub](https://github.com/webship/workspace-google-drive) · [Issues](https://github.com/webship/workspace-google-drive/issues) · [Releases](https://github.com/webship/workspace-google-drive/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/google-drive) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Google Drive for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a
 **Sync to Drive** button in the rail of the videos, audio, docs and specs workspaces (and **Sync
 test reports** on the test workspace), the `cmd-tools-google-drive-sync.sh` command behind it, a
@@ -10,15 +14,17 @@ with your own Google account, and choose a storage folder (any folder, or one in
 shared drive). New and changed files go up in chunks; nothing on Drive is ever deleted, and nothing
 already there is replaced until you approve it.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-google-drive
+bash core/scripts/plugins.sh --require @webship.co/workspace-google-drive
 bash core/scripts/plugins.sh --activate google-drive-sync --with-needs
 bash core/scripts/plugins.sh --install google-drive-sync     # the command in each workspace, the bash function, the settings file
 bash core/scripts/plugins.sh --configure google-drive-sync   # core/config/plugin.google-drive-sync.settings.yml
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require google-drive-sync --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 ## What it goes with
 
